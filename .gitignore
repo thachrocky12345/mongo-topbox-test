@@ -81,7 +81,6 @@ target/
 celerybeat-schedule
 
 # dotenv
-.env
 
 # virtualenv
 venv/
@@ -93,4 +92,5 @@ ENV/
 # Rope project settings
 .ropeproject
 # VSCode
-.vscode/
+config.bat
+node_modules
